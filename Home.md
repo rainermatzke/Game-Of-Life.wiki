@@ -13,3 +13,4 @@ Buttons and Fields:
 - initialize the board with given random set up lifes
 - one step, run to end and stop
 - go back to a given generation
+- configure extra info on board about new born or just died cells
